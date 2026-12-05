@@ -6,3 +6,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "FaceTrack"
 include(":app") 
+project(":app").projectDir = file("app/app") 
